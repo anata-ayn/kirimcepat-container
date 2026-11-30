@@ -201,3 +201,9 @@ curl -i http://localhost:8000/health
 container/   salinan Dockerfile, compose.yaml, .env.example, .dockerignore, .gitignore
 bukti/       output asli dari setiap pengujian (01–10)
 ```
+
+---
+
+## Dokumentasi screenshot
+
+Screenshot setiap langkah (diambil di laptop Windows) ada di [`screenshots/`](screenshots/README.md). Halaman itu berisi daftar perintah, apa yang harus terlihat di tiap gambar, dan galeri untuk laporan.
