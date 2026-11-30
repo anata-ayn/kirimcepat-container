@@ -33,7 +33,7 @@ Screenshot diambil oleh **Anata Budi Ayuni** di laptop Windows (PowerShell, Dock
 | 16 | `16-persistensi.png` | `docker compose down` lalu `docker compose up -d --wait` lalu `docker compose exec db sh -c 'mysql -uroot -p"$MYSQL_ROOT_PASSWORD" -e "SELECT COUNT(*) FROM $MYSQL_DATABASE.tarif_zona"'` | Data masih ada setelah `down` / `up` |
 | 17 | `17-docker-push.png` | `docker push anatabudiayuni/kirimcepat:3` dan `docker push anatabudiayuni/kirimcepat:latest` | `Pushed` / `digest: sha256:...` |
 | 18 | `18-docker-hub.png` | Buka `https://hub.docker.com/r/anatabudiayuni/kirimcepat/tags` | Tag `3` dan `latest` muncul |
-| 19 | `19-github-pr.png` | Halaman PR container di `github.com/ZendayGT/KirimCepat/pulls?q=is:pr` | PR dari branch `container/hardening` berstatus **Merged** |
+| 19 | `19-github-pr.png` | Halaman PR di `github.com/NabilSabila/KirimCepat/pulls?q=is:pr` | PR #1 oleh `anata-ayn` (Container: healthcheck, image Docker Hub, hardening Dockerfile) berstatus **Merged** |
 | 20 | `20-repo-dokumentasi.png` | Buka `https://github.com/anata-ayn/kirimcepat-container` | README, folder `container/`, `bukti/`, `screenshots/` |
 
 ---
